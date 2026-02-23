@@ -1,0 +1,27 @@
+# Build folders
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+*.cmake
+compile_commands.json
+
+# Qt Creator / Qt
+*.pro.user
+*.user
+*.autosave
+*.qmlproject.user
+
+# C++ artifacts
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# OS noise
+.DS_Store
+Thumbs.db
