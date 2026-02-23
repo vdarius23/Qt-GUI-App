@@ -25,3 +25,8 @@ compile_commands.json
 # OS noise
 .DS_Store
 Thumbs.db
+
+# Visual Studio / IntelliSense
+.vs/
+*.VC.db
+*.VC.opendb
